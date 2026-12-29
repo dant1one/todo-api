@@ -1,0 +1,12 @@
+.git
+.idea
+.vscode
+*.log
+.env
+data/
+todo-api
+Dockerfile*
+.dockerignore
+compose*.yaml
+.env*
+nginx/
